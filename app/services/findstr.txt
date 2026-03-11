@@ -1,0 +1,20 @@
+C:\mj\inv\etrade_dashboard>findstr /s "&amp" *.*
+venv\Lib\site-packages\markupsafe\_native.py:        s.replace("&", "&amp;")
+venv\Lib\site-packages\markupsafe\_speedups.cp313-win_amd64.pyd:Hâ┬δHâ┬L;┼r╤Hà╥uïâ└tëHï├Hï\$@Hïl$HHâ─ ^├A≈╤Lët$8AâßIì
+                                                                                                                     A┴ßáH┴ΦHì4δHïs8Aï^ ÷├ t≈╙âπ@Hü╦áH┴δI▐δIï^83 H;⌡â╪@╢âΘ"äÿâΘtwâΘtVâΘt/â∙H ╟ΘáHï╓Lï╟H+╫Hï╦ΦÆH▀3 ╟&gt;Hâ├δ~Hï╓Lï╟H+╫Hï╦ΦpH▀3 ╟&lt;Hâ├δ\Hï╓Lï╟H+╫Hï╦ΦNH▀╟&#39δ6Hï╓Lï╟H+╫Hï╦Φ2H▀╟&ampδ␦Hï╓Lï╟H+╫Hï╦ΦH▀╟&#343 ╞C;Hâ├H ╞H;⌡é,   H+≈Lï╟Hï╓Hï╦ΦµHï|$0Iï╞Lït$8áH┴ΦHδHïQ8LïIE3└Jì,JH;╒âOfÉ╖Hâ┬âΦ"t␦âΦtâΦtâΦtâ°uâα@H
+venv\Lib\site-packages\markupsafe\__init__.py:    Markup('&amp;lt;User 1&amp;gt;')
+venv\Lib\site-packages\markupsafe\__init__.py:    Markup('<em>foo &amp; bar</em>')
+venv\Lib\site-packages\markupsafe\__pycache__\_native.cpython-313.pyc:5$)
+                                                                         N┌&z&amp;┌>z&gt;┌<z&lt;┌'z&#39;┌"z&#34;)┌replac_escape_innerrnv\etrade_dashboard\venv\Lib\site-packages\markupsafe/_native.py┌
+              sEÇα      Å       ë       É#Éw▀   ëÉÉf╙   ▀       ëÉÉf╙   ▀       ëÉÉg╙   ▀       ëÉÉg╙   ≡
+                                                                                                         ≤N)┌strr
+r                                                                                                                ⌐r
+venv\Lib\site-packages\markupsafe\__pycache__\__init__.cpython-313.pyc:Markup('&amp;lt;User 1&amp;gt;')
+venv\Lib\site-packages\markupsafe\__pycache__\__init__.cpython-313.pyc:Markup('<em>foo &amp; bar</em>')
+venv\Lib\site-packages\pip\_vendor\distlib\compat.py:# For converting & <-> &amp; etc.
+venv\Lib\site-packages\pip\_vendor\rich\jupyter.py:        return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+venv\Lib\site-packages\pip\_vendor\rich\__pycache__\jupyter.cpython-313.pyc:$)
+                                                                              Nrrc≤fòURSS5RSS5RSS5$)z
+                                                                                                     Escape html.┌&z&amp<span style="z">z</span>zrs r┌es<a href="z" target="_blank">z</a>┌)┌code)ÇαÅ|ë|ÿCá╙)╫1╤1░#░v╙>╫F╤F└s╚F╙SSr␦z
+
+C:\mj\inv\etrade_dashboard>
